@@ -1,0 +1,9 @@
+Video URL:
+https://lfasunfarsw.github.io/player/?list=https://raw.githubusercontent.com/lfasunfarsw/c11c53c670a69d6c/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://lfasunfarsw.github.io/player/?list=https://raw.githubusercontent.com/lfasunfarsw/c11c53c670a69d6c/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - zxx (Signs & Songs): https://user-images.lasyhost.tech/subtitles/a52b52f77a54e6b42bb080c21c3a84d0.ass
+  - eng (Full Subtitles [Asakura]): https://user-images.lasyhost.tech/subtitles/5dfb011e5dfce03e25884f2f0aa155de.ass
